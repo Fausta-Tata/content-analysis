@@ -125,3 +125,6 @@ The YouTube Data API has a free daily quota (10,000 units), which is enough for 
 ## Tech stack
 
 Python (pandas, NumPy, SciPy), YouTube Data API v3, Jupyter, Power BI 
+
+## Disclaimer
+This is an Independent portfolio project using public YouTube data. Not affiliated with, or endorsed by, SM Entertainment. 
